@@ -70,14 +70,12 @@ L’outil convient surtout aux petits réseaux. Un grand nombre d’augmentation
 | [algorithm.py](algorithm.py) | Contrôles, réseau résiduel, DFS, historique du flot et coupe minimale |
 | [exemples/exemple_cours.json](exemples/exemple_cours.json) | Sommets, arcs ordonnés, capacités et bornes |
 | [captures/](captures/) | Six captures de l’application en cours d’exécution |
-| [Rapport Word](documents/Rapport_Ford_Fulkerson.docx) | Étude, calcul manuel, réalisation et tests |
-| [Présentation PowerPoint](documents/Presentation_Ford_Fulkerson.pptx) | Douze diapositives et notes pour les quatre intervenants |
 
 ## Vérifications
 
 Les essais comprennent le réseau du cours, un arc unique, des chemins séparés, une destination inaccessible, une inversion indispensable, une capacité nulle et deux arcs opposés. Les saisies négatives et non numériques ont été refusées. Les contrôles ont porté sur les capacités, les bilans des sommets et l’égalité entre le flot maximum et la capacité de la coupe.
 
-Le chapitre 7 présente les résultats et la comparaison avec l’énumération exhaustive des coupes sur 1 000 petits graphes. Pour contrôler rapidement le moteur sans ouvrir la fenêtre, exécuter le code suivant dans Python depuis le dossier du projet.
+Sur 1 000 petits graphes, le flot calculé était égal à la capacité minimale obtenue en énumérant toutes les coupes. Pour contrôler rapidement le moteur sans ouvrir la fenêtre, exécuter le code suivant dans Python depuis le dossier du projet.
 
 ```python
 from algorithm import ford_fulkerson
@@ -89,7 +87,7 @@ assert etapes[-1]["flot"][("b", "a")] == 1
 assert S == {"s"} and capacite == 3
 ```
 
-## Groupe et soutenance
+## Groupe
 
 - YOUNES MAHMOUD YASSINE
 - [Nom de l'étudiant 2]
@@ -97,5 +95,3 @@ assert S == {"s"} and capacite == 3
 - [Nom de l'étudiant 4]
 
 Encadré par [Nom du professeur].
-
-Chaque intervenant présente trois diapositives. Les trois premiers axes portent sur les fondements, la méthode et l’exemple du cours. Younes Mahmoud Yassine présente le quatrième axe, consacré à la réalisation informatique et à la démonstration. Prévoir la fenêtre de l’application ouverte avant la diapositive 11.
